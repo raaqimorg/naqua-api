@@ -1,0 +1,14 @@
+naqua-api
+https://github.com/raaqimorg/naqua-api
+
+The code is under the MIT license (see LICENSE).
+
+The purification rates in data/ and in the test fixtures are not under the MIT
+license. They are published by the Al-Maqased Center for Economic
+Consultations (https://almaqased.net), under the supervision of Dr. Mohammed
+bin Saud Al-Osaimi, and the center reserves all rights to its published lists.
+Ask the center before you reuse them.
+
+The lettering in .github/readme_banner_*.webp and .github/readme_tagline_*.svg
+is drawn from the Amiri typeface (https://github.com/aliftype/amiri), under the
+SIL Open Font License, version 1.1.

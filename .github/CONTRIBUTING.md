@@ -26,7 +26,7 @@ For a large or significant change, wait until the maintainers agree on the appro
 ## Making changes
 
 1. Fork the repo, and create a branch off `main`.
-2. Set it up and run it locally. See [Try it](../README.md#try-it) in the README.
+2. Set it up and run it locally. See [Develop](../README.md#develop) in the README.
 3. Follow the rules in [`AGENTS.md`](../AGENTS.md). It lists what is easy to get wrong here: the missing build step, the Effect style, the error envelope, UTC day numbers, and the rounding that mirrors the website.
 4. Run `pnpm check` before you open a pull request. GitHub Actions runs the same check on every push and pull request.
 5. If a fixture changed, say why in the pull request:
